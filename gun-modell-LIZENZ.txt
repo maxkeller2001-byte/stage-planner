@@ -55,6 +55,15 @@ gun-rev.glb   Revolver (6 Schuss Major; die 8er-Trommel für Minor wird im Progr
 gun-dot.glb   Rotpunktvisier (Production Optics, Optics, PCC Optics)
   Vom Projektinhaber bereitgestellte Modelle; Herkunft und Lizenz sind bei ihm hinterlegt.
 
+gun-sg.glb    Bockflinte (Trap, Doppeltrap, Skeet) samt Schrotpatrone
+  Grundlage: "Stoeger Condor Outback O/U Shotgun" von 8sianDude (https://sketchfab.com/haoliu95)
+  Quelle:    https://sketchfab.com/3d-models/stoeger-condor-outback-ou-shotgun-6f083a5d1c7d4fdebefb5daa8ac5af15
+  Lizenz:    CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  This work is based on "Stoeger Condor Outback O/U Shotgun" by 8sianDude, licensed under CC-BY-4.0.
+  Bearbeitung: in Laufbündel mit Vorderschaft, Basküle mit Schaft, Abzug und Verschlusshebel zerlegt (Kipplauf),
+               eine Patrone ausgewählt, lose Patronen entfernt, Texturen verkleinert.
+  Bis die Datei geladen ist, zeigt das Programm eine selbst gebaute Flinte.
+
 Bearbeitung für alle Modelle: in bewegliche Teile zerlegt (Schlitten, Abzug, Hahn, Magazin, Trommel), Dreiecke für VR-Brillen
 reduziert, Texturen verkleinert, als GLB gespeichert. Die Rohdateien werden nicht weitergegeben.
-Genannte Marken (z. B. Glock, Colt, Kimber, Beretta) gehören ihren Inhabern; der Stage Planner steht in keiner Verbindung zu den Herstellern.
+Genannte Marken (z. B. Glock, Colt, Kimber, Beretta, Stoeger) gehören ihren Inhabern; der Stage Planner steht in keiner Verbindung zu den Herstellern.
