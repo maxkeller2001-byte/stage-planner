@@ -1,4 +1,4 @@
-Klänge der Schießsimulation im Stage Planner (sfx.wav)
+Klänge der Schießsimulation in Range Sim (sfx.wav)
 
 Alle Aufnahmen stehen unter CC0 1.0 (gemeinfrei, https://creativecommons.org/publicdomain/zero/1.0/).
 Geschnitten, auf Mono 32 kHz umgerechnet und in eine Datei zusammengefasst mit tools/sfx-build.py.

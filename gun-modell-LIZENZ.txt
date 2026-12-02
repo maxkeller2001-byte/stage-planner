@@ -1,4 +1,4 @@
-3D-Modelle der Waffen und Patronen im Stage Planner (gun-*.glb)
+3D-Modelle der Waffen und Patronen in Range Sim (gun-*.glb)
 
 gun-g19.glb   Production / Production Optics
   Grundlage: "Glock 19 Semi Automatic Pistol 9mm" von luisbcompany
@@ -66,4 +66,4 @@ gun-sg.glb    Bockflinte (Trap, Doppeltrap, Skeet) samt Schrotpatrone
 
 Bearbeitung für alle Modelle: in bewegliche Teile zerlegt (Schlitten, Abzug, Hahn, Magazin, Trommel), Dreiecke für VR-Brillen
 reduziert, Texturen verkleinert, als GLB gespeichert. Die Rohdateien werden nicht weitergegeben.
-Genannte Marken (z. B. Glock, Colt, Kimber, Beretta, Stoeger) gehören ihren Inhabern; der Stage Planner steht in keiner Verbindung zu den Herstellern.
+Genannte Marken (z. B. Glock, Colt, Kimber, Beretta, Stoeger) gehören ihren Inhabern; Range Sim steht in keiner Verbindung zu den Herstellern.
