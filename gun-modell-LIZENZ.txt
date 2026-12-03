@@ -66,4 +66,11 @@ gun-sg.glb    Bockflinte (Trap, Doppeltrap, Skeet) samt Schrotpatrone
 
 Bearbeitung für alle Modelle: in bewegliche Teile zerlegt (Schlitten, Abzug, Hahn, Magazin, Trommel), Dreiecke für VR-Brillen
 reduziert, Texturen verkleinert, als GLB gespeichert. Die Rohdateien werden nicht weitergegeben.
-Genannte Marken (z. B. Glock, Colt, Kimber, Beretta, Stoeger) gehören ihren Inhabern; Range Sim steht in keiner Verbindung zu den Herstellern.
+Genannte Marken (z. B. Glock, Colt, Kimber, Beretta, Stoeger) gehören ihren Inhabern; Range Sim steht in keiner Verbindung zu den Herstellern.
+
+Handschuh-Hand in VR (hand-glove.glb)
+  Grundlage: "VR Hand Glove" von Erick Marin (https://sketchfab.com/erickmarin221)
+  Quelle:    https://sketchfab.com/3d-models/vr-hand-glove-5d8ee3d4f1f247a4a1e6193b037ba66c
+  Lizenz:    CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  This work is based on "VR Hand Glove" by Erick Marin, licensed under CC-BY-4.0.
+  Bearbeitung: Texturen verkleinert, Animation und ungenutzte Daten entfernt (tools/hand-glb.py); linke Hand gespiegelt, Fingerhaltungen im Programm.
